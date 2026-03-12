@@ -1,67 +1,61 @@
-LINUX BASIC COMMANDS
+GIT BASIC COMMANDS
 
-pwd
-Shows the current working directory.
+git --version
+Shows installed Git version.
 
-ls
-Lists files and folders in the current directory.
+git init
+Initializes a new Git repository.
 
-ls -l
-Shows detailed list of files and folders.
+git clone <repository_url>
+Downloads a repository from GitHub.
 
-ls -a
-Shows hidden files also.
+git status
+Shows the current status of files.
 
-cd directory_name
-Changes the directory.
+git add file.txt
+Adds a specific file to staging area.
 
-cd ..
-Move to previous directory.
+git add .
+Adds all changed files to staging area.
 
-mkdir folder_name
-Creates a new directory.
+git commit -m "message"
+Saves changes with a commit message.
 
-rmdir folder_name
-Deletes an empty directory.
+git log
+Shows commit history.
 
-touch file.txt
-Creates a new empty file.
+git diff
+Shows changes between files.
 
-cp file1 file2
-Copies file1 to file2.
+git branch
+Shows all branches.
 
-mv file1 file2
-Moves or renames a file.
+git branch branch_name
+Creates a new branch.
 
-rm file.txt
-Deletes a file.
+git checkout branch_name
+Switches to another branch.
 
-cat file.txt
-Displays file content.
+git checkout -b branch_name
+Creates and switches to a new branch.
 
-nano file.txt
-Opens file in nano editor.
+git merge branch_name
+Merges another branch into current branch.
 
-vi file.txt
-Opens file in vi editor.
+git remote -v
+Shows remote repository details.
 
-clear
-Clears the terminal screen.
+git push
+Uploads commits to remote repository.
 
-history
-Shows previously used commands.
+git push origin main
+Pushes code to main branch.
 
-whoami
-Shows the current user name.
+git pull
+Fetches and merges changes from remote repo.
 
-uname -a
-Shows system information.
+git fetch
+Downloads changes without merging.
 
-df -h
-Shows disk space usage.
-
-free -h
-Shows memory usage.
-
-top
-Shows running processes.
+git rm file.txt
+Removes file from repository.
