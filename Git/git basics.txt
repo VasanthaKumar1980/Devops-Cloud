@@ -1,0 +1,67 @@
+LINUX BASIC COMMANDS
+
+pwd
+Shows the current working directory.
+
+ls
+Lists files and folders in the current directory.
+
+ls -l
+Shows detailed list of files and folders.
+
+ls -a
+Shows hidden files also.
+
+cd directory_name
+Changes the directory.
+
+cd ..
+Move to previous directory.
+
+mkdir folder_name
+Creates a new directory.
+
+rmdir folder_name
+Deletes an empty directory.
+
+touch file.txt
+Creates a new empty file.
+
+cp file1 file2
+Copies file1 to file2.
+
+mv file1 file2
+Moves or renames a file.
+
+rm file.txt
+Deletes a file.
+
+cat file.txt
+Displays file content.
+
+nano file.txt
+Opens file in nano editor.
+
+vi file.txt
+Opens file in vi editor.
+
+clear
+Clears the terminal screen.
+
+history
+Shows previously used commands.
+
+whoami
+Shows the current user name.
+
+uname -a
+Shows system information.
+
+df -h
+Shows disk space usage.
+
+free -h
+Shows memory usage.
+
+top
+Shows running processes.
